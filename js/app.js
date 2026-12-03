@@ -520,7 +520,7 @@ function renderStorefrontCategories() {
       html += `<li><a class="cc-nav__link ${isAct ? 'is-active' : ''}" href="${pageHref}">${label}</a></li>`;
     });
     html += `
-      <li><a class="cc-nav__link ${window.location.hash === '#builder' ? 'is-active' : ''}" href="index.html#builder"><span style="background:#ff7a1a;color:#fff;font-size:10px;padding:2px 6px;border-radius:4px;margin-right:4px;">PRO</span> PC Builder</a></li>
+
       <li><a class="cc-nav__link ${currentPage === 'contactus.html' ? 'is-active' : ''}" href="contactus.html">Contact Us</a></li>
     `;
     navList.innerHTML = html;
@@ -540,7 +540,7 @@ function renderStorefrontCategories() {
       mHtml += `<li><a class="cc-nav__link ${isAct ? 'is-active' : ''}" href="${pageHref}">${icon} ${label} ${khLabel}</a></li>`;
     });
     mHtml += `
-      <li><a class="cc-nav__link" href="index.html#builder">⚙️ <span style="background:#ff7a1a;color:#fff;font-size:10px;padding:2px 6px;border-radius:4px;margin-right:4px;">PRO</span> PC Builder</a></li>
+
       <li><a class="cc-nav__link ${currentPage === 'contactus.html' ? 'is-active' : ''}" href="contactus.html">📍 Contact Us</a></li>
     `;
     mobileList.innerHTML = mHtml;

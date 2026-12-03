@@ -1,3 +1,13 @@
+# VRS COMPUTER
+
+The public catalog and product manager are described in [CATALOG-ADMIN.md](CATALOG-ADMIN.md). The current product catalog is stored in `data/products.json`.
+
+---
+
+## Earlier project documentation
+
+The following describes the original static prototype. Its browser-only administration and sample inventory have been replaced; use the product catalog guide above for current instructions.
+
 # ⚡ VRS COMPUTER - Next-Gen Computer Store & Custom PC Configurator
 
 > A high-end, modern e-commerce and showcase website designed for **VRS COMPUTER**, inspired by Cambodian computer retailers like CC Computer (`cccomputerkh.com`), but rebuilt from the ground up with state-of-the-art cyber-luxe aesthetics, responsive design, and powerful interactive tools.
